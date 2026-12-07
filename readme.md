@@ -17,6 +17,9 @@ A modular Bash pipeline (with Python support for tabular metric aggregation) des
   * Calls `03_summarize_qc.sh` and saves both the general log file from the pipeline and the log for each individual sample.
 * **`03_summarize_qc.sh`**: reads all the `*_fastp.json` files generated from the previous run in the current folder, extracts the main metrics through a Python script and saves them in a CSV table in `results/qc_summary_<RUN_TAG>.csv`.
 
+<img width="2400" height="1792" alt="Gemini_Generated_Image_h730slh730slh730" src="https://github.com/user-attachments/assets/ca7c843c-1850-4743-a59f-c705bd660f37" />
+
+
 ---
 
 ## Managing re-execution (`RUN_TAG` e `OVERWRITE`)
