@@ -53,7 +53,7 @@ The idea is to have the possibility to execute the scripts again changing just t
    ./03_summarize_qc.sh ./config.sh
    ```
    the following image is an example of the result obtained by the execution of the command above:
-   <img width="600" height="67" alt="Screenshot 2026-12-07 alle 17 05 11" src="https://github.com/user-attachments/assets/90cfa4b8-cd18-4821-a8b6-9be78f6e65b2" />
+   <img width="400" height="67" alt="Screenshot 2026-12-07 alle 17 05 11" src="https://github.com/user-attachments/assets/90cfa4b8-cd18-4821-a8b6-9be78f6e65b2" />
 
 
 ---
